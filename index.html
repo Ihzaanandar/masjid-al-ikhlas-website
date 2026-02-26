@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Masjid Al-Ikhlas - Pusat ibadah yang nyaman, ramah anak, dan menyejukkan hati. Informasi jadwal sholat, program kegiatan, dan infaq.">
+    <title>Beranda - Masjid Al-Ikhlas</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕌</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50">
+
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-emerald-800 font-bold text-xl tracking-tight">
+                <i class="fas fa-mosque text-2xl"></i> Masjid Al-Ikhlas
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold text-gray-600">
+                <a href="index.html" class="text-emerald-600">Beranda</a>
+                <a href="profil.html" class="hover:text-emerald-600 transition">Profil</a>
+                <a href="program.html" class="hover:text-emerald-600 transition">Program</a>
+                <a href="infaq.html" class="hover:text-emerald-600 transition">Infaq</a>
+                <a href="kontak.html" class="hover:text-emerald-600 transition">Kontak</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-emerald-800 text-2xl" aria-label="Toggle menu"><i
+                    class="fas fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-6 space-y-4 shadow-lg">
+            <a href="index.html" class="block font-bold text-emerald-600">Beranda</a>
+            <a href="profil.html" class="block hover:text-emerald-600">Profil</a>
+            <a href="program.html" class="block hover:text-emerald-600">Program</a>
+            <a href="infaq.html" class="block hover:text-emerald-600">Infaq</a>
+            <a href="kontak.html" class="block hover:text-emerald-600">Kontak</a>
+        </div>
+    </nav>
+
+    <section class="relative h-[600px] flex items-center justify-center text-center text-white overflow-hidden">
+        <div class="absolute inset-0 bg-black/50 z-10"></div>
+        <img src="assets/img/hero-masjid.jpg" alt="Masjid Al-Ikhlas tampak depan"
+            class="absolute inset-0 w-full h-full object-cover z-0">
+
+        <div class="relative z-20 px-6 max-w-4xl mx-auto animate-fade-in-up">
+            <span
+                class="bg-emerald-600/80 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4 inline-block">Ahlan
+                Wa Sahlan</span>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Membangun Peradaban <br>dari Masjid</h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-8">Pusat ibadah yang nyaman, ramah anak, dan menyejukkan hati.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="infaq.html"
+                    class="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-3 rounded-full font-bold transition shadow-lg hover:shadow-emerald-500/30">
+                    <i class="fas fa-hand-holding-heart mr-2"></i> Infaq Sekarang
+                </a>
+                <a href="profil.html"
+                    class="bg-white/10 backdrop-blur hover:bg-white/20 text-white border border-white/30 px-8 py-3 rounded-full font-bold transition">
+                    Tentang Kami
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div
+        class="bg-emerald-900 text-white py-6 relative z-30 -mt-10 mx-4 md:mx-20 rounded-xl shadow-2xl flex flex-wrap justify-center items-center gap-4 md:gap-12">
+        <div class="text-center px-4">
+            <p class="text-xs text-emerald-300 uppercase font-bold">Subuh</p>
+            <p class="text-xl font-bold">04:15</p>
+        </div>
+        <div class="text-center px-4">
+            <p class="text-xs text-emerald-300 uppercase font-bold">Dzuhur</p>
+            <p class="text-xl font-bold">11:50</p>
+        </div>
+        <div class="text-center px-4 border-x border-emerald-700">
+            <p class="text-xs text-emerald-300 uppercase font-bold">Ashar</p>
+            <p class="text-xl font-bold">15:15</p>
+        </div>
+        <div class="text-center px-4">
+            <p class="text-xs text-emerald-300 uppercase font-bold">Maghrib</p>
+            <p class="text-xl font-bold">17:55</p>
+        </div>
+        <div class="text-center px-4">
+            <p class="text-xs text-emerald-300 uppercase font-bold">Isya</p>
+            <p class="text-xl font-bold">19:10</p>
+        </div>
+    </div>
+
+    <section class="py-24 bg-emerald-800 text-white text-center px-6 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/arabesque.png')]">
+        </div>
+        <div class="relative z-10 max-w-3xl mx-auto">
+            <i class="fas fa-quote-left text-4xl text-emerald-400 mb-6 block"></i>
+            <h2 class="text-2xl md:text-3xl font-serif italic mb-6">"Hanyalah yang memakmurkan masjid-masjid Allah ialah
+                orang-orang yang beriman kepada Allah dan hari kemudian..."</h2>
+            <p class="text-emerald-200 font-bold">— QS. At-Taubah: 18</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h4 class="text-white text-lg font-bold mb-4 flex items-center gap-2">
+                    <i class="fas fa-map-marker-alt text-emerald-500"></i> Alamat Masjid
+                </h4>
+                <p class="text-sm leading-relaxed">
+                    Jl. Kebahagiaan No. 99, Kelurahan Damai,<br>
+                    Kecamatan Sejahtera, Kota Baru, 12345.
+                </p>
+            </div>
+            <div class="md:text-right">
+                <div class="flex md:justify-end gap-4 mb-4 text-xl">
+                    <a href="#" class="hover:text-emerald-500 transition" aria-label="Facebook"><i
+                            class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-emerald-500 transition" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/6281234567890" class="hover:text-emerald-500 transition"
+                        aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <a href="https://wa.me/6281234567890"
+                    class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-lg font-bold transition">
+                    <i class="fab fa-whatsapp"></i> Hubungi Kami
+                </a>
+                <p class="text-xs text-gray-500 mt-4">© 2025 Masjid Al-Ikhlas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scroll-top"
+        class="fixed bottom-6 right-6 bg-emerald-600 hover:bg-emerald-700 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 translate-y-4 pointer-events-none z-50"
+        aria-label="Kembali ke atas">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

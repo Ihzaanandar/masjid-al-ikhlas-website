@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Profil Masjid Al-Ikhlas - Sejarah, Visi & Misi, dan Struktur Pengurus DKM Masjid Al-Ikhlas.">
+    <title>Profil - Masjid Al-Ikhlas</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕌</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="flex flex-col min-h-screen bg-gray-50">
+
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-emerald-800 font-bold text-xl tracking-tight">
+                <i class="fas fa-mosque text-2xl"></i> Masjid Al-Ikhlas
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold text-gray-600">
+                <a href="index.html" class="hover:text-emerald-600 transition">Beranda</a>
+                <a href="profil.html" class="text-emerald-600">Profil</a>
+                <a href="program.html" class="hover:text-emerald-600 transition">Program</a>
+                <a href="infaq.html" class="hover:text-emerald-600 transition">Infaq</a>
+                <a href="kontak.html" class="hover:text-emerald-600 transition">Kontak</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-emerald-800 text-2xl" aria-label="Toggle menu"><i
+                    class="fas fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-6 space-y-4 shadow-lg">
+            <a href="index.html" class="block hover:text-emerald-600">Beranda</a>
+            <a href="profil.html" class="block font-bold text-emerald-600">Profil</a>
+            <a href="program.html" class="block hover:text-emerald-600">Program</a>
+            <a href="infaq.html" class="block hover:text-emerald-600">Infaq</a>
+            <a href="kontak.html" class="block hover:text-emerald-600">Kontak</a>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <section class="py-12 container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-emerald-800 mb-10">Tentang Masjid Kami</h2>
+
+            <div class="flex justify-center gap-4 mb-8 flex-wrap">
+                <button class="tab-btn bg-emerald-600 text-white px-6 py-2 rounded-full font-semibold shadow transition"
+                    data-target="sejarah">Sejarah</button>
+                <button
+                    class="tab-btn bg-white text-emerald-600 px-6 py-2 rounded-full font-semibold shadow hover:bg-emerald-50 transition"
+                    data-target="visi">Visi & Misi</button>
+                <button
+                    class="tab-btn bg-white text-emerald-600 px-6 py-2 rounded-full font-semibold shadow hover:bg-emerald-50 transition"
+                    data-target="struktur">Struktur Pengurus</button>
+            </div>
+
+            <div id="sejarah"
+                class="tab-content bg-white p-8 rounded-xl shadow-sm animate-fade-in border border-emerald-50">
+                <h3 class="text-2xl font-bold mb-4 border-b pb-2 text-emerald-800">Sejarah Singkat</h3>
+                <p class="mb-4 text-gray-600 leading-relaxed">Masjid Al-Ikhlas didirikan pada tahun 2010. Berawal dari
+                    sebuah musholla kecil berukuran 6x6 meter...</p>
+                <p class="text-gray-600 leading-relaxed">Pada tahun 2015, dilakukan renovasi besar untuk menampung
+                    jamaah yang semakin banyak.</p>
+            </div>
+
+            <div id="visi" class="tab-content hidden bg-white p-8 rounded-xl shadow-sm border border-emerald-50">
+                <h3 class="text-2xl font-bold mb-4 border-b pb-2 text-emerald-800">Visi & Misi</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-emerald-50 p-6 rounded-lg">
+                        <h4 class="font-bold text-emerald-700 mb-2 italic">Visi</h4>
+                        <p class="text-gray-700">"Terwujudnya masyarakat madani yang berlandaskan Al-Qur'an."</p>
+                    </div>
+                    <div class="bg-emerald-50 p-6 rounded-lg">
+                        <h4 class="font-bold text-emerald-700 mb-2 italic">Misi</h4>
+                        <ul class="list-disc ml-5 text-gray-700 space-y-2">
+                            <li>Menyelenggarakan peribadatan yang nyaman.</li>
+                            <li>Mengelola dana ZISWAF secara transparan.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="struktur" class="tab-content hidden bg-white p-8 rounded-xl shadow-sm border border-emerald-50">
+                <h3 class="text-2xl font-bold mb-6 border-b pb-2 text-emerald-800">Struktur Pengurus (DKM)</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="p-6 border border-emerald-100 rounded-2xl hover:bg-emerald-50 transition">
+                        <div
+                            class="w-24 h-24 bg-emerald-100 rounded-full mx-auto mb-4 overflow-hidden ring-4 ring-emerald-100 flex items-center justify-center">
+                            <i class="fas fa-user text-3xl text-emerald-500"></i>
+                        </div>
+                        <h5 class="font-bold text-gray-800">H. Ahmad</h5>
+                        <p class="text-xs font-semibold text-emerald-600 uppercase tracking-wider">Ketua Umum</p>
+                    </div>
+                    <div class="p-6 border border-emerald-100 rounded-2xl hover:bg-emerald-50 transition">
+                        <div
+                            class="w-24 h-24 bg-emerald-100 rounded-full mx-auto mb-4 overflow-hidden ring-4 ring-emerald-100 flex items-center justify-center">
+                            <i class="fas fa-user text-3xl text-emerald-500"></i>
+                        </div>
+                        <h5 class="font-bold text-gray-800">Ust. Budi</h5>
+                        <p class="text-xs font-semibold text-emerald-600 uppercase tracking-wider">Sekretaris</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h4 class="text-white text-lg font-bold mb-4 flex items-center gap-2">
+                    <i class="fas fa-map-marker-alt text-emerald-500"></i> Alamat Masjid
+                </h4>
+                <p class="text-sm leading-relaxed">
+                    Jl. Kebahagiaan No. 99, Kelurahan Damai,<br>
+                    Kecamatan Sejahtera, Kota Baru, 12345.
+                </p>
+            </div>
+            <div class="md:text-right">
+                <div class="flex md:justify-end gap-4 mb-4 text-xl">
+                    <a href="#" class="hover:text-emerald-500 transition" aria-label="Facebook"><i
+                            class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-emerald-500 transition" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/6281234567890" class="hover:text-emerald-500 transition"
+                        aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <a href="https://wa.me/6281234567890"
+                    class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-lg font-bold transition">
+                    <i class="fab fa-whatsapp"></i> Hubungi Kami
+                </a>
+                <p class="text-xs text-gray-500 mt-4">© 2025 Masjid Al-Ikhlas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scroll-top"
+        class="fixed bottom-6 right-6 bg-emerald-600 hover:bg-emerald-700 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 translate-y-4 pointer-events-none z-50"
+        aria-label="Kembali ke atas">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

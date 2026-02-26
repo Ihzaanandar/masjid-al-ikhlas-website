@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Program Masjid Al-Ikhlas - Kegiatan rutin kajian, TPA, dan program pembangunan masjid.">
+    <title>Program - Masjid Al-Ikhlas</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕌</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50">
+
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-emerald-800 font-bold text-xl tracking-tight">
+                <i class="fas fa-mosque text-2xl"></i> Masjid Al-Ikhlas
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold text-gray-600">
+                <a href="index.html" class="hover:text-emerald-600 transition">Beranda</a>
+                <a href="profil.html" class="hover:text-emerald-600 transition">Profil</a>
+                <a href="program.html" class="text-emerald-600">Program</a>
+                <a href="infaq.html" class="hover:text-emerald-600 transition">Infaq</a>
+                <a href="kontak.html" class="hover:text-emerald-600 transition">Kontak</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-emerald-800 text-2xl" aria-label="Toggle menu"><i
+                    class="fas fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-6 space-y-4 shadow-lg">
+            <a href="index.html" class="block hover:text-emerald-600">Beranda</a>
+            <a href="profil.html" class="block hover:text-emerald-600">Profil</a>
+            <a href="program.html" class="block font-bold text-emerald-600">Program</a>
+            <a href="infaq.html" class="block hover:text-emerald-600">Infaq</a>
+            <a href="kontak.html" class="block hover:text-emerald-600">Kontak</a>
+        </div>
+    </nav>
+
+    <header class="bg-emerald-800 py-16 text-center text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/arabesque.png')]">
+        </div>
+        <div class="relative z-10">
+            <h1 class="text-4xl font-extrabold tracking-tight mb-2">Program Masjid</h1>
+            <p class="text-emerald-200">Khidmat kami untuk umat dan pembangunan rumah Allah</p>
+        </div>
+    </header>
+
+    <section class="container mx-auto px-6 -mt-8 relative z-20">
+        <div class="flex justify-center gap-4">
+            <button
+                class="program-tab-btn bg-emerald-600 text-white px-8 py-4 rounded-2xl font-bold shadow-lg transition-all border-2 border-transparent"
+                data-target="kegiatan-section">
+                <i class="fas fa-calendar-check mr-2"></i> Kegiatan Masjid
+            </button>
+            <button
+                class="program-tab-btn bg-white text-emerald-600 px-8 py-4 rounded-2xl font-bold shadow-md transition-all border-2 border-emerald-100 hover:border-emerald-600"
+                data-target="pembangunan-section">
+                <i class="fas fa-tools mr-2"></i> Pembangunan
+            </button>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-6 py-12">
+        <div id="kegiatan-section" class="program-content animate-up">
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm card-premium">
+                    <img src="assets/img/kajian-pekanan.jpg" alt="Kajian pekanan malam Rabu di Masjid Al-Ikhlas"
+                        class="w-full h-56 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Kajian Pekanan Malam Rabu</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">Pembahasan Kitab Adabul Mufrad bersama Ust. Ahmad.
+                            Terbuka untuk umum setiap Selasa Ba'da Isya.</p>
+                        <div class="flex items-center text-emerald-600 font-bold text-sm">
+                            <i class="far fa-clock mr-2"></i> 19:30 - 21:00 WIB
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm card-premium">
+                    <img src="assets/img/tpa-anak-sholeh.jpg" alt="TPA Anak Sholeh Masjid Al-Ikhlas"
+                        class="w-full h-56 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">TPA Anak Sholeh</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">Pendidikan Al-Qur'an dan akhlak bagi anak-anak
+                            usia 5-12 tahun. Dilaksanakan setiap Senin-Jumat sore.</p>
+                        <div class="flex items-center text-emerald-600 font-bold text-sm">
+                            <i class="fas fa-users mr-2"></i> 120 Santri Aktif
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="pembangunan-section" class="program-content hidden animate-up">
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-emerald-100 mb-10">
+                <h3 class="text-xl font-bold mb-4">Renovasi Aula Serbaguna</h3>
+                <div class="w-full bg-gray-100 rounded-full h-10 p-2 shadow-inner">
+                    <div class="bg-gradient-to-r from-emerald-500 to-emerald-800 h-6 rounded-full flex items-center justify-end px-4 text-white font-bold text-sm"
+                        style="width: 70%">70% Selesai</div>
+                </div>
+            </div>
+
+            <h4 class="text-lg font-bold mb-6 text-gray-700">Dokumen Transparansi:</h4>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12">
+                <a href="#"
+                    class="flex items-center justify-between bg-white p-6 rounded-2xl border-l-4 border-red-500 shadow-sm card-premium">
+                    <span class="font-bold">Dokumen RAB</span>
+                    <i class="fas fa-file-pdf text-red-500 text-2xl"></i>
+                </a>
+                <a href="#"
+                    class="flex items-center justify-between bg-white p-6 rounded-2xl border-l-4 border-blue-500 shadow-sm card-premium">
+                    <span class="font-bold">Proposal Hibah</span>
+                    <i class="fas fa-file-word text-blue-500 text-2xl"></i>
+                </a>
+                <a href="#"
+                    class="flex items-center justify-between bg-white p-6 rounded-2xl border-l-4 border-orange-500 shadow-sm card-premium">
+                    <span class="font-bold">Slide PPT Progres</span>
+                    <i class="fas fa-file-powerpoint text-orange-500 text-2xl"></i>
+                </a>
+            </div>
+
+            <h4 class="text-lg font-bold mb-6 text-gray-700">Foto Progres Pembangunan:</h4>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="group relative overflow-hidden rounded-2xl h-40">
+                    <img src="assets/img/dokumentasi-pembangunan.jpg" alt="Progres pembangunan minggu ke-1"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div
+                        class="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                        <p class="text-white text-xs font-bold">Minggu ke-1</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h4 class="text-white text-lg font-bold mb-4 flex items-center gap-2">
+                    <i class="fas fa-map-marker-alt text-emerald-500"></i> Alamat Masjid
+                </h4>
+                <p class="text-sm leading-relaxed">
+                    Jl. Kebahagiaan No. 99, Kelurahan Damai,<br>
+                    Kecamatan Sejahtera, Kota Baru, 12345.
+                </p>
+            </div>
+            <div class="md:text-right">
+                <div class="flex md:justify-end gap-4 mb-4 text-xl">
+                    <a href="#" class="hover:text-emerald-500 transition" aria-label="Facebook"><i
+                            class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-emerald-500 transition" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/6281234567890" class="hover:text-emerald-500 transition"
+                        aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <a href="https://wa.me/6281234567890"
+                    class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-lg font-bold transition">
+                    <i class="fab fa-whatsapp"></i> Hubungi Kami
+                </a>
+                <p class="text-xs text-gray-500 mt-4">© 2025 Masjid Al-Ikhlas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scroll-top"
+        class="fixed bottom-6 right-6 bg-emerald-600 hover:bg-emerald-700 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 translate-y-4 pointer-events-none z-50"
+        aria-label="Kembali ke atas">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
